@@ -12,3 +12,4 @@
 - Initialized the local Git repository on `main`.
 - Organized skills under `skills/` by category: `collaboration`, `notion`, `planning`, and `technical`.
 - Added `notion-ai-collab-setup` to the `notion` category.
+- Added pinned validation dependencies, a category-aware skill validator, and a read-only GitHub Actions workflow.
