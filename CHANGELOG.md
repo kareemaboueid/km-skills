@@ -14,3 +14,4 @@
 - Added `notion-ai-collab-setup` to the `notion` category.
 - Added pinned validation dependencies, a category-aware skill validator, and a read-only GitHub Actions workflow.
 - Added the README, project scope, MIT license, and cited research on repository setup and skill distribution.
+- Added editor, line-ending, and ignore rules for consistent files and local artifacts.
