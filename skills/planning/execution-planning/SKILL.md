@@ -1,6 +1,8 @@
 ---
 name: execution-planning
 description: Use for turning goals into practical execution plans, organizing messy priorities, reducing overwhelm, building roadmaps, sequencing work, clarifying next actions, and transforming ambiguity into structured progress. Prioritize practicality, momentum, realistic execution, and sustainable progress. Use when the goal is execution, not deciding direction or designing complex systems.
+metadata:
+  version: "1"
 ---
 
 # Purpose

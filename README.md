@@ -60,6 +60,17 @@ python -m pip install -r requirements-dev.txt
 python scripts/validate_skills.py
 ```
 
+## Versioning
+
+Each skill records its version in `metadata.version` in its `SKILL.md` frontmatter. The Agent Skills specification rejects a top-level `version` field, so the version lives under `metadata`:
+
+```yaml
+metadata:
+  version: "1"
+```
+
+Raise it whenever a skill's instructions change, and keep it equal to the version recorded wherever the skill is installed or catalogued.
+
 ## Project scope
 
 See [SCOPE.md](SCOPE.md) for the project's purpose and boundaries.

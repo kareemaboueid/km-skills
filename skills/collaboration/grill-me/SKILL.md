@@ -1,6 +1,8 @@
 ---
 name: "grill-me"
 description: "Stress-test any idea, plan, decision, system design, writing concept, or project through a one-question-at-a-time interview that resolves open branches, assumptions, and blind spots before execution starts. Use when the user says 'grill me', 'stress-test this', 'poke holes in this', 'challenge my assumptions', or wants an interview to clarify and lock down decisions."
+metadata:
+  version: "1"
 ---
 
 # Grill Me

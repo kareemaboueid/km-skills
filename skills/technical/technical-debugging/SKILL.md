@@ -1,6 +1,8 @@
 ---
 name: technical-debugging
 description: Use for debugging programming issues, runtime errors, Linux problems, Git issues, APIs, installation failures, configuration problems, development environments, backend issues, and technical troubleshooting. Prioritize root-cause analysis, evidence-based diagnosis, safe troubleshooting, and reliable fixes. Use when something is broken, failing, behaving unexpectedly, or producing errors.
+metadata:
+  version: "1"
 ---
 
 # Purpose

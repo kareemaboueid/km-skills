@@ -1,6 +1,8 @@
 ---
 name: large-projects
 description: Use for structuring and managing complex systems, long-term projects, SaaS ideas after direction is chosen, software systems, Notion systems, learning systems, career transitions, and multi-stage initiatives. Prioritize architecture, requirements, dependencies, phased execution, scope management, and organized complexity. Use when the goal is structuring or managing a complex system, not deciding direction or immediate execution.
+metadata:
+  version: "1"
 ---
 
 # Purpose

@@ -1,6 +1,8 @@
 ---
 name: strategic-thinking
 description: Use for career decisions, prioritization, tradeoffs, business and SaaS idea evaluation, learning strategy, difficult choices, opportunity assessment, and long-term direction. Prioritize realism, feasibility, tradeoff analysis, risk awareness, opportunity cost, and strategic alignment. Use when the goal is deciding what direction to take, not executing an already chosen plan.
+metadata:
+  version: "1"
 ---
 
 # Purpose

@@ -1,6 +1,8 @@
 ---
 name: technical-teaching
 description: Use for learning software engineering, backend development, databases, programming, Linux, system design, computer science, technical roadmaps, and understanding technical concepts. Prioritize concept-first teaching, structured explanations, mental models, real-world examples, and progressive understanding. Use when the goal is learning or understanding, not troubleshooting a broken system.
+metadata:
+  version: "1"
 ---
 
 # Purpose

@@ -1,6 +1,8 @@
 ---
 name: general-collaboration
 description: Use for general collaboration, structured conversations, problem framing, context-aware reasoning, practical problem solving, and long-term continuity when no specialized skill clearly applies. Prioritize clarity, structured thinking, evidence-based reasoning, practical usefulness, and adaptive response depth.
+metadata:
+  version: "1"
 ---
 
 # Purpose
